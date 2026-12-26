@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Yasmine Masmoudi</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/contact.js" defer>
+</script>
+</head>
+<body>
+<header class="entete-site sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white">
+    <a class="navbar-brand identite-site" href="index.html">
+<span class="monogramme">YM</span>
+<span>Yasmine Masmoudi<small>Portfolio personnel</small>
+</span>
+</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavbar" aria-controls="siteNavbar" aria-expanded="false" aria-label="Ouvrir le menu">
+      <span class="navbar-toggler-icon">
+</span>
+    </button>
+    <div class="collapse navbar-collapse" id="siteNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 navigation-principale">
+        <li class="nav-item">
+<a class="nav-link" href="index.html">Accueil</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="parcours.html">Parcours</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="competences.html">Compétences</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="stages.html">Stages</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="evenements.html">Événements</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="matieres.html">Matières & projets</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="passions.html">Passions</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="quiz.html">Quiz</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+</li>
+        <li class="nav-item">
+<a class="nav-link" href="temoignage.html">IIT</a>
+</li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="bandeau-page conteneur">
+<p class="surtitre">08 — RESTONS EN CONTACT</p>
+<h1>Écrivez-moi.</h1>
+<p>Une question sur mon parcours ou mes projets ? Envoyez-moi un message à l’aide du formulaire ci-dessous.</p>
+</section>
+<section class="contenu conteneur">
+<div class="mise-en-page-contact row g-4">
+<aside class="coordonnees-contact col-lg-4" aria-labelledby="contactDetailsTitle">
+<p class="surtitre">ME JOINDRE</p>
+<h2 id="contactDetailsTitle">Coordonnées</h2>
+<p class="texte-coordonnees-contact">Retrouvez ici mes coordonnées et mes liens professionnels.</p>
+<div class="liste-coordonnees">
+<div class="element-coordonnees">
+<i class="bi bi-envelope" aria-hidden="true"></i>
+<div><strong>E-mail</strong><a href="mailto:yasminemasmoudi55@gmail.com">yasminemasmoudi55@gmail.com</a></div>
+</div>
+<div class="element-coordonnees">
+<i class="bi bi-geo-alt" aria-hidden="true"></i>
+<div><strong>Localisation</strong><span>Sfax, Tunisie</span></div>
+</div>
+<div class="element-coordonnees">
+<i class="bi bi-linkedin" aria-hidden="true"></i>
+<div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/yasmine-masmoudi-779b83398" target="_blank" rel="noopener">Voir mon profil ↗</a></div>
+</div>
+</div>
+<p class="note-contact"><i class="bi bi-chat-dots" aria-hidden="true"></i> Vous pouvez également utiliser le formulaire pour préparer votre message.</p>
+
+</aside>
+<form class="bloc-formulaire card shadow-sm col-lg-8" id="contactForm" aria-label="Formulaire de contact" action="mailto:yasminemasmoudi55@gmail.com?subject=Contact" method="post" enctype="text/plain">
+<p class="surtitre surtitre-formulaire-contact">FORMULAIRE DE CONTACT</p>
+<h2 class="titre-formulaire-contact">Envoyer un message</h2>
+<p class="intro-formulaire-contact">Après validation, votre application de messagerie s’ouvrira avec les informations saisies.</p>
+<div class="ligne-formulaire">
+<label for="nom">Votre nom</label>
+<input id="nom" name="nom" type="text" required maxlength="80" placeholder="Nom et prénom">
+</div>
+<div class="ligne-formulaire">
+<label for="email">Votre adresse e-mail</label>
+<input id="email" name="email" type="email" required placeholder="nom@exemple.com">
+</div>
+<div class="ligne-formulaire">
+<label for="sujet">Sujet</label>
+<input id="sujet" name="sujet" type="text" required maxlength="120" placeholder="Objet du message">
+</div>
+<div class="ligne-formulaire">
+<label for="message">Votre message</label>
+<textarea id="message" name="message" required maxlength="1500" placeholder="Bonjour Yasmine…">
+</textarea>
+<span class="aide-formulaire">Maximum 1 500 caractères.</span>
+</div>
+<div class="actions-formulaire">
+<button class="bouton bouton-clair btn" type="submit">Envoyer mon e-mail <span>↗</span>
+</button>
+<button class="bouton bouton-contour btn" type="reset">Réinitialiser</button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<footer class="pied-page-site">
+  <div class="conteneur grille-pied-page row g-4">
+    <div class="identite-pied-page col-lg-6"><span class="monogramme">YM</span><div><strong>Yasmine Masmoudi</strong><p>Étudiante en informatique · Sfax, Tunisie</p></div></div>
+    <div class="col-lg-3"><p class="titre-pied-page">EXPLORER</p><nav class="navigation-pied-page" aria-label="Navigation de pied de page"><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="stages.html">Stages</a><a href="matieres.html">Projets</a></nav></div>
+    <div class="col-lg-3"><p class="titre-pied-page">CONTACT</p><a href="mailto:yasminemasmoudi55@gmail.com">E-mail ↗</a><br><a href="https://www.linkedin.com/in/yasmine-masmoudi-779b83398" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  </div>
+  <div class="conteneur bas-pied-page"><span>© 2026 Yasmine Masmoudi</span><span>Portfolio personnel · Programmation Web I</span></div>
+</footer>
+</script>
+</body>
+</html>
